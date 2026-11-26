@@ -1,6 +1,6 @@
 # Cloud-Native 5G Testbed for Handover Prediction and Anomaly Detection
 
-Rihem Fathallah — personal research project (ML for 5G/6G networks). **Status: in progress.**
+Rihem Fathallah — personal research project (ML for 5G/6G networks). 
 No result in this repository is final until it appears in `results/` with a manifest, produced on
 the testbed described below.
 
